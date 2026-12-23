@@ -41,6 +41,9 @@ h2 { font-size: 1.05rem; font-weight: 700; letter-spacing: 0.22em; text-transfor
 .ligne { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .nom { font-weight: 600; }
 .prix { font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.formats { display: inline-block; text-align: right; }
+.format { display: block; white-space: nowrap; }
+.f-label { color: #6b6b6b; font-weight: 400; font-size: 0.8rem; margin-right: 0.3rem; }
 .unite { font-weight: 400; color: var(--gris); font-size: 0.8rem; }
 .description { margin: 0.15rem 0 0 0; color: var(--texte-doux); }
 .marques { margin-top: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.4rem; font-size: 0.72rem; color: var(--gris); }
